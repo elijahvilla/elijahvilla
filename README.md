@@ -1,6 +1,6 @@
 # Hey, I'm Elijah 👋
 
-MIS student at the University of Arizona (graduating May 2027) and an operations intern on the data side at Bombardier, where I automate SAP report pulls, build Excel/VBA tools for the ops teams, and report KPIs in Power BI.
+MIS student at the University of Arizona (graduating May 2027). 
 
 I like turning messy data into something people can actually use, and most of my side projects end up being about video games.
 
@@ -18,4 +18,3 @@ I like turning messy data into something people can actually use, and most of my
 
 SQL · Python (pandas) · Excel (Power Query, VBA) · Power BI · Tableau · SAP ECC · DuckDB · BigQuery · Git · Claude Code
 
-📫 Open to data, BI and business-systems roles starting summer 2027, anywhere in the US.
