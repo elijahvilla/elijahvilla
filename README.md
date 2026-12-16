@@ -1,4 +1,4 @@
-# Hey, I'm Elijah 👋
+# Hey, I'm Elijah
 
 MIS student at the University of Arizona, graduating May 2027.
 
